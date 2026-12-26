@@ -8,7 +8,7 @@ export default function AboutSection() {
     <section className="sound-section bg-sound-dark">
       <Container>
         <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-20">
-          {/* Content */}
+          
           <div className="max-w-xl">
             <span className="sound-section-label">
               About Sound Fusion Entertainment
@@ -49,19 +49,12 @@ export default function AboutSection() {
               help create an experience you will enjoy.
             </p>
 
-            <div className="mt-8">
-              <Button
-                href="/contact"
-                variant="secondary"
-              >
-                Tell Us About Your Event
-              </Button>
-            </div>
+            
           </div>
 
-          {/* The Knot recognition */}
+          
           <div className="relative mx-auto w-full max-w-2xl">
-            {/* Decorative background */}
+            
             <div
               className="absolute -inset-2 translate-x-3 translate-y-3 border border-sound-lime/30 sm:-inset-3 sm:translate-x-4 sm:translate-y-4"
               style={{
@@ -71,16 +64,16 @@ export default function AboutSection() {
               aria-hidden="true"
             />
 
-            {/* Image */}
+            
             <div
-              className="relative aspect-[4/3] w-full overflow-hidden bg-sound-black"
+              className="relative aspect-4/3 w-full overflow-hidden bg-sound-black"
               style={{
                 clipPath:
                   "polygon(0 0, 92% 0, 100% 10%, 100% 100%, 8% 100%, 0 90%)",
               }}
             >
               <Image
-                src="/images/reconocimiento-de-bodas-sound-fusion.png"
+                src="/images/reconocimiento-de-bodas-sound-fusion.webp"
                 alt="Sound Fusion Entertainment profile and wedding recognition on The Knot"
                 fill
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 90vw, 50vw"
@@ -88,14 +81,14 @@ export default function AboutSection() {
               />
 
               <div
-                className="pointer-events-none absolute inset-0 bg-gradient-to-br from-transparent via-transparent to-sound-black/10"
+                className="pointer-events-none absolute inset-0 bg-lineal-to-br from-transparent via-transparent to-sound-black/10"
                 aria-hidden="true"
               />
             </div>
 
-            {/* Recognition information */}
+            
             <div className="relative z-10 mt-6 flex items-center gap-4 sm:mt-7">
-              <div className="h-px flex-1 bg-gradient-to-r from-transparent to-sound-lime/40" />
+              <div className="h-px flex-1 bg-lineal-to-r from-transparent to-sound-lime/40" />
 
               <div className="shrink-0 border border-sound-lime/30 bg-sound-black px-5 py-3 text-center shadow-xl">
                 <span className="block text-[10px] font-semibold uppercase tracking-[0.24em] text-sound-lime">
@@ -107,7 +100,7 @@ export default function AboutSection() {
                 </span>
               </div>
 
-              <div className="h-px flex-1 bg-gradient-to-l from-transparent to-sound-lime/40" />
+              <div className="h-px flex-1 bg-lineal-to-l from-transparent to-sound-lime/40" />
             </div>
           </div>
         </div>

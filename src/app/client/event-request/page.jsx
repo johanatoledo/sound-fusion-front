@@ -16,7 +16,7 @@ export const metadata = {
 
 export default function ContactPage() {
   return (
-    <main className="min-h-screen bg-sound-black pt-[var(--navbar-height)]">
+    <main className="min-h-screen bg-sound-black pt-(--navbar-height)">
       <section className="sound-section">
         <Container>
           <SectionTitle

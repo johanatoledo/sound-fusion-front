@@ -8,10 +8,8 @@ import Button from "@/components/ui/Button";
 import Container from "@/components/ui/Container";
 
 const SOCIAL_ICONS = {
-  instagram: FaInstagram,
   facebook: FaFacebookF,
-  tiktok: FaTiktok,
-  youtube: FaYoutube,
+ 
 };
 
 export default function Footer() {
@@ -21,7 +19,7 @@ export default function Footer() {
     <footer className="border-t border-white/10 bg-sound-black">
       <Container>
         <div className="grid gap-12 py-12 md:grid-cols-2 lg:grid-cols-5 lg:py-16">
-          {/* Marca */}
+        
           <div className="lg:col-span-2">
             <Link
               href="/"
@@ -49,7 +47,7 @@ export default function Footer() {
               </Button>
             </div>
 
-            {/* Redes sociales */}
+            
             <div className="mt-8">
               
 
@@ -79,7 +77,7 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Servicios */}
+          
           <div>
             <h2 className="font-bold text-sound-lime">
               Services
@@ -101,7 +99,7 @@ export default function Footer() {
             </nav>
           </div> 
 
-          {/* Navegación */}
+          
           <div>
             <h2 className="font-bold text-sound-lime">
               Quick Links
@@ -123,7 +121,7 @@ export default function Footer() {
             </nav>
           </div>
 
-          {/* Contacto */}
+          
           <div>
             <h2 className="font-bold text-sound-lime">
               Contact
@@ -141,12 +139,12 @@ export default function Footer() {
                 />
 
                 <span  className=" text-sound-white">
-                  +1 (000) 000-0000
+                  +1 (301) 501-2353
                 </span>
               </a>
 
               <a
-                href="mailto:info@soundfusion.com"
+                href="mailto:Sound.fusion.entertainment@live.com"
                 className="flex items-start gap-3 text-sm text-sound-gray transition hover:text-sound-lime"
               >
                 <Mail
@@ -156,10 +154,10 @@ export default function Footer() {
                 />
 
                 <span  className=" text-sound-white">
-                  info@soundfusion.com
+                  Sound.fusion.entertainment@live.com
                 </span>
               </a>
-
+              
               <div className="flex items-start gap-3 text-sm text-sound-gray">
                 <MapPin
                   size={18}
@@ -171,9 +169,9 @@ export default function Footer() {
                   Serving weddings, private parties and corporate events
                 </span>
               </div>
-            </div>
+            </div> 
 
-            {/* Legal */}
+            
             <nav
               className="mt-7 flex flex-col gap-3"
               aria-label="Legal navigation"

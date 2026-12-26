@@ -8,8 +8,8 @@ import ffmpegPath from "ffmpeg-static";
 
 const execFileAsync = promisify(execFile);
 
-const INPUT_DIR = path.resolve("./public");
-const OUTPUT_DIR = path.resolve("./public-optimized");
+const INPUT_DIR = path.resolve("./public/branding");
+const OUTPUT_DIR = path.resolve("./branding-optimized");
 
 const IMAGE_EXTENSIONS = new Set([
   ".jpg",
@@ -39,9 +39,7 @@ const VIDEO_CONFIG = {
 };
 
 
-/* ==========================================================================
-   HELPERS
-   ========================================================================== */
+
 
 async function ensureDir(directory) {
   await fs.mkdir(directory, {
@@ -81,9 +79,7 @@ function getOutputData(filePath) {
 }
 
 
-/* ==========================================================================
-   IMAGE OPTIMIZATION
-   ========================================================================== */
+
 
 async function optimizeImage(filePath) {
   const {
@@ -126,9 +122,6 @@ async function optimizeImage(filePath) {
 }
 
 
-/* ==========================================================================
-   VIDEO OPTIMIZATION
-   ========================================================================== */
 
 async function optimizeVideo(filePath) {
   if (!ffmpegPath) {
@@ -150,14 +143,7 @@ async function optimizeVideo(filePath) {
     `${parsed.name}.mp4`
   );
 
-  /*
-   * scale:
-   *
-   * - limita el video a VIDEO_CONFIG.maxWidth
-   * - mantiene el aspect ratio
-   * - no aumenta videos pequeños
-   * - garantiza dimensiones pares para H.264
-   */
+ 
 
   const scaleFilter =
     `scale='min(${VIDEO_CONFIG.maxWidth},iw)':-2`;
@@ -225,9 +211,6 @@ async function optimizeVideo(filePath) {
 }
 
 
-/* ==========================================================================
-   FILE PROCESSOR
-   ========================================================================== */
 
 async function processFile(filePath) {
   const extension = path
@@ -245,9 +228,7 @@ async function processFile(filePath) {
 }
 
 
-/* ==========================================================================
-   DIRECTORY WALKER
-   ========================================================================== */
+
 
 async function walk(directory) {
   const entries = await fs.readdir(
@@ -277,9 +258,7 @@ async function walk(directory) {
 }
 
 
-/* ==========================================================================
-   MAIN
-   ========================================================================== */
+
 
 async function main() {
   console.log(

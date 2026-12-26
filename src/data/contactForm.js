@@ -176,6 +176,6 @@ export const INITIAL_CONTACT_FORM = {
 
   message: "",
 
-  // Honeypot anti-bot
+  
   website: "",
 };

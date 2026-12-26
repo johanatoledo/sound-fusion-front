@@ -55,7 +55,7 @@ const HIGHLIGHTS = [
 export default function AboutPage() {
   return (
     <main className="min-h-screen bg-sound-black">
-      {/* Page Hero */}
+      
       <section className="relative overflow-hidden bg-sound-black pt-(--navbar-height)">
         <Container>
           <div className="flex min-h-[52svh] items-center py-16 lg:py-20">
@@ -79,11 +79,7 @@ export default function AboutPage() {
                 our clients.
               </p>
 
-              <div className="mt-8">
-                <Button href="/contact">
-                  Tell Us About Your Event
-                </Button>
-              </div>
+             
             </div>
           </div>
         </Container>
@@ -94,10 +90,10 @@ export default function AboutPage() {
         />
       </section>
 
-      {/* Existing Home About Section */}
+      
       <AboutSection />
 
-      {/* Experience / Highlights */}
+      
       <section className="sound-section bg-sound-black">
         <Container>
           <div className="mx-auto max-w-3xl text-center">
@@ -148,7 +144,7 @@ export default function AboutPage() {
         </Container>
       </section>
 
-      {/* Personalized Service */}
+      
       <section className="sound-section bg-sound-dark-soft">
         <Container>
           <div className="grid gap-12 lg:grid-cols-2 lg:gap-20">
@@ -191,7 +187,7 @@ export default function AboutPage() {
         </Container>
       </section>
 
-      {/* Final CTA */}
+      
       <section className="sound-section bg-sound-black">
         <Container>
           <div className="sound-card sound-glow px-6 py-14 text-center sm:px-10 lg:py-16">
@@ -214,11 +210,7 @@ export default function AboutPage() {
                 support your production.
               </p>
 
-              <div className="mt-8 flex justify-center">
-                <Button href="/contact">
-                  Tell Us About Your Event
-                </Button>
-              </div>
+             
             </div>
           </div>
         </Container>

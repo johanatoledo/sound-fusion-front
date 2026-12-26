@@ -41,31 +41,14 @@ export const FOOTER_INFO_LINKS = [
     href: "/privacy-policy",
     label: "Privacy Policy",
   },
-  {
-    href: "/terms",
-    label: "Terms",
-  },
+ 
 ];
 
 export const SOCIAL_LINKS = [
   {
-    href: "https://www.instagram.com/",
-    label: "Instagram",
-    platform: "instagram",
-  },
-  {
-    href: "https://www.facebook.com/",
+    href: "https://www.facebook.com/SoundFusionEntertainmentGC?mibextid=wwXIfr&mibextid=wwXIfr",
     label: "Facebook",
     platform: "facebook",
   },
-  {
-    href: "https://www.tiktok.com/",
-    label: "TikTok",
-    platform: "tiktok",
-  },
-  {
-    href: "https://www.youtube.com/",
-    label: "YouTube",
-    platform: "youtube",
-  },
+
 ];

@@ -48,7 +48,7 @@ export default function GalleryPage() {
 
   return (
     <main className="min-h-screen bg-sound-black pt-(--navbar-height)">
-      {/* Header */}
+      
       <section className="sound-section">
         <Container>
           <SectionTitle
@@ -60,7 +60,7 @@ export default function GalleryPage() {
         </Container>
       </section>
 
-      {/* Photos */}
+      
       {hasImages && (
         <section
           className="pb-20 lg:pb-28"
@@ -85,7 +85,7 @@ export default function GalleryPage() {
         </section>
       )}
 
-      {/* Videos */}
+      
       {hasVideos && (
         <section
           className="sound-section sound-bg-dark"
@@ -115,7 +115,7 @@ export default function GalleryPage() {
         </section>
       )}
 
-      {/* Empty state */}
+      
       {!hasImages && !hasVideos && (
         <section className="pb-20 lg:pb-28">
           <Container>
